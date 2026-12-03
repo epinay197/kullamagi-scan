@@ -1,8 +1,11 @@
 {
-  "asof": "2026-12-01",
-  "page": "scan_2026-12-01.html",
-  "candidates": 0,
+  "asof": "2026-12-02",
+  "page": "scan_2026-12-02.html",
+  "candidates": 2,
   "regime_on": false,
-  "entry_session": "2026-12-02",
-  "tickers": []
+  "entry_session": "2026-12-03",
+  "tickers": [
+    "CLX",
+    "GME"
+  ]
 }
