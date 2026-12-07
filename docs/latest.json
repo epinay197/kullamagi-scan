@@ -1,11 +1,10 @@
 {
-  "asof": "2026-12-03",
-  "page": "scan_2026-12-03.html",
-  "candidates": 2,
+  "asof": "2026-12-04",
+  "page": "scan_2026-12-04.html",
+  "candidates": 1,
   "regime_on": false,
-  "entry_session": "2026-12-04",
+  "entry_session": "2026-12-07",
   "tickers": [
-    "AZTA",
-    "RYTM"
+    "AZTA"
   ]
 }
