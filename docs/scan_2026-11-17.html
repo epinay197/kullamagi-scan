@@ -2475,7 +2475,7 @@ footer p+p{margin-top:8px}
   0.5% risk with a 25% per-name cap, whole shares &mdash; a sizing
   yardstick, not anyone's account. Educational research, not advice.</p>
 </footer>
-</div><!--ICT_SCLINK--><script>window.ICT_SCLINK=Object.assign({"bareFutures": false, "skip": ["BONDS", "BRENT", "CRYPTO", "DJI", "DJX", "DXY", "ENERGY", "ETFS", "FX", "GRAINS", "INDICES", "METALS", "NDX", "RATES", "SOFTS", "STOCKS", "TNX", "VVIX", "XSP"], "selectors": [], "headers": null},window.ICT_SCLINK||{});
+</div><!--ICT_SCLINK--><script>window.ICT_SCLINK=Object.assign({"bareFutures": false, "skip": ["BONDS", "BRENT", "CRYPTO", "DJI", "DJX", "DXY", "ENERGY", "ETFS", "FX", "GRAINS", "INDICES", "METALS", "NDX", "RATES", "SOFTS", "STOCKS", "TNX", "VVIX", "XSP"], "selectors": [".tk", "th.ck"], "headers": null, "channel": "kulla52"},window.ICT_SCLINK||{});
 /* ICT_SCLink.js - makes every symbol on a report page a link to the Sierra Chart review chartbook.
    Inlined into pages by sclink_inject.py. Finds symbols in:
      1. any element with data-sc="TICKER"            (explicit, always wins)
@@ -2497,7 +2497,8 @@ footer p+p{margin-top:8px}
                     'a.ict-scl:hover{color:#7cc4ff;border-bottom-color:#7cc4ff}';
   (document.head || document.documentElement).appendChild(css);
 
-  function href(t) { return 'ictsc://open?sym=' + encodeURIComponent(t) + (CFG.bareFutures ? '&fut=1' : ''); }
+  function href(t) { return 'ictsc://open?sym=' + encodeURIComponent(t) + (CFG.bareFutures ? '&fut=1' : '') +
+                           (CFG.channel ? '&ch=' + encodeURIComponent(CFG.channel) : ''); }   // ch = which SC chart listens
   function mk(t, label) {
     var a = document.createElement('a');
     a.className = 'ict-scl'; a.href = href(t); a.title = 'Open ' + t + ' in Sierra Chart'; a.textContent = label;

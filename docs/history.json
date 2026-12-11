@@ -1,0 +1,814 @@
+{
+"2026-09-04": [
+{
+"adr_mult": 0.54810685648906,
+"adr_pct": 6.322598429563595,
+"asof": "2026-09-04",
+"close": 15.04,
+"kind": "CAND",
+"mfe_price": 17.725561236588256,
+"pivot": 15.3313,
+"regime_on": false,
+"shares": 94,
+"stop": 14.8,
+"ticker": "REPL"
+},
+{
+"adr_mult": 0.766512834264309,
+"adr_pct": 8.396002358568854,
+"asof": "2026-09-04",
+"close": 13.86,
+"kind": "CAND",
+"mfe_price": 17.072370991749043,
+"pivot": 14.14,
+"regime_on": false,
+"shares": 54,
+"stop": 13.23,
+"ticker": "SLS"
+},
+{
+"adr_mult": 0.8942381907638075,
+"adr_pct": 7.622377293288032,
+"asof": "2026-09-04",
+"close": 11.43,
+"kind": "CAND",
+"mfe_price": 13.772080814881445,
+"pivot": 11.59,
+"regime_on": false,
+"shares": 63,
+"stop": 10.8,
+"ticker": "ABCL"
+}
+],
+"2026-09-08": [
+{
+"adr_mult": 0.43899751582750557,
+"adr_pct": 5.77457333470505,
+"asof": "2026-09-08",
+"close": 14.77,
+"kind": "CAND",
+"mfe_price": 17.128053100894547,
+"pivot": 14.99,
+"regime_on": false,
+"shares": 131,
+"stop": 14.61,
+"ticker": "REPL"
+},
+{
+"adr_mult": 0.5561044157219178,
+"adr_pct": 9.509133954418438,
+"asof": "2026-09-08",
+"close": 140.33,
+"kind": "CAND",
+"mfe_price": 182.14402879187412,
+"pivot": 147.4999,
+"regime_on": false,
+"shares": 6,
+"stop": 139.7,
+"ticker": "MRNA"
+}
+],
+"2026-09-09": [
+{
+"adr_mult": 0.6049842737999503,
+"adr_pct": 5.041633418508413,
+"asof": "2026-09-09",
+"close": 6.8,
+"kind": "CAND",
+"mfe_price": 7.7423776583348305,
+"pivot": 6.885,
+"regime_on": true,
+"shares": 238,
+"stop": 6.675,
+"ticker": "PGEN"
+},
+{
+"adr_mult": 0.6100738200551059,
+"adr_pct": 9.588445509516086,
+"asof": "2026-09-09",
+"close": 135.61,
+"kind": "CAND",
+"mfe_price": 178.0299729120017,
+"pivot": 143.94,
+"regime_on": true,
+"shares": 5,
+"stop": 135.52,
+"ticker": "MRNA"
+}
+],
+"2026-09-10": [
+{
+"adr_mult": 0.45543787208981373,
+"adr_pct": 8.020419726071598,
+"asof": "2026-09-10",
+"close": 13.49,
+"kind": "CAND",
+"mfe_price": 16.56379287700961,
+"pivot": 13.825,
+"regime_on": false,
+"shares": 99,
+"stop": 13.32,
+"ticker": "SLS"
+},
+{
+"adr_mult": 0.5211475718398365,
+"adr_pct": 9.44518738073819,
+"asof": "2026-09-10",
+"close": 136.62,
+"kind": "CAND",
+"mfe_price": 169.12189807435954,
+"pivot": 137.13,
+"regime_on": false,
+"shares": 7,
+"stop": 130.38,
+"ticker": "MRNA"
+}
+],
+"2026-09-11": [],
+"2026-09-14": [],
+"2026-09-15": [
+{
+"adr_mult": 0.9365586459253954,
+"adr_pct": 9.829953184299985,
+"asof": "2026-09-15",
+"close": 143.77,
+"kind": "CAND",
+"mfe_price": 184.80421247109922,
+"pivot": 148.6999,
+"regime_on": false,
+"shares": 3,
+"stop": 135.0101,
+"ticker": "MRNA"
+}
+],
+"2026-09-16": [
+{
+"adr_mult": 0.6740066408516092,
+"adr_pct": 9.87250334160834,
+"asof": "2026-09-16",
+"close": 145.62,
+"kind": "CAND",
+"mfe_price": 185.24670448984355,
+"pivot": 148.93,
+"regime_on": false,
+"shares": 5,
+"stop": 139.02,
+"ticker": "MRNA"
+}
+],
+"2026-09-17": [],
+"2026-09-18": [],
+"2026-09-21": [],
+"2026-09-22": [],
+"2026-09-23": [],
+"2026-09-24": [
+{
+"adr_mult": 0.894951361704119,
+"adr_pct": 4.618076997045575,
+"asof": "2026-09-24",
+"close": 91.28,
+"kind": "CAND",
+"mfe_price": 101.89252225709977,
+"pivot": 91.46,
+"regime_on": true,
+"shares": 13,
+"stop": 87.68,
+"ticker": "ESTC"
+}
+],
+"2026-09-25": [
+{
+"adr_mult": 0.7567383849054949,
+"adr_pct": 10.39168117125531,
+"asof": "2026-09-25",
+"close": 10.14,
+"kind": "CAND",
+"mfe_price": 13.4620001808602,
+"pivot": 10.7124,
+"regime_on": true,
+"shares": 59,
+"stop": 9.87,
+"ticker": "OKLL"
+}
+],
+"2026-09-28": [
+{
+"adr_mult": 0.5948719583893088,
+"adr_pct": 3.083979952196489,
+"asof": "2026-09-28",
+"close": 157.62,
+"kind": "CAND",
+"mfe_price": 170.70276823042997,
+"pivot": 158.62,
+"regime_on": true,
+"shares": 15,
+"stop": 155.71,
+"ticker": "HURN"
+},
+{
+"adr_mult": 0.6125774771337645,
+"adr_pct": 9.941387257009115,
+"asof": "2026-09-28",
+"close": 9.64,
+"kind": "CAND",
+"mfe_price": 12.639864387737974,
+"pivot": 10.148,
+"regime_on": true,
+"shares": 80,
+"stop": 9.53,
+"ticker": "OKLL"
+},
+{
+"adr_mult": 0.6675021075303376,
+"adr_pct": 7.823498133749299,
+"asof": "2026-09-28",
+"close": 52.32,
+"kind": "CAND",
+"mfe_price": 63.957685649233376,
+"pivot": 53.6,
+"regime_on": true,
+"shares": 17,
+"stop": 50.8009,
+"ticker": "PLSE"
+}
+],
+"2026-09-29": [
+{
+"adr_mult": 0.6356478253591644,
+"adr_pct": 6.215895037004612,
+"asof": "2026-09-29",
+"close": 35.68,
+"kind": "CAND",
+"mfe_price": 42.478838268021065,
+"pivot": 36.825,
+"regime_on": true,
+"shares": 34,
+"stop": 35.37,
+"ticker": "BLSH"
+},
+{
+"adr_mult": 0.6964899598541116,
+"adr_pct": 10.013726151072964,
+"asof": "2026-09-29",
+"close": 9.64,
+"kind": "CAND",
+"mfe_price": 12.697911385782692,
+"pivot": 10.18,
+"regime_on": true,
+"shares": 70,
+"stop": 9.47,
+"ticker": "OKLL"
+}
+],
+"2026-09-30": [
+{
+"adr_mult": 0.8733300238988418,
+"adr_pct": 10.178155617742156,
+"asof": "2026-09-30",
+"close": 9.56,
+"kind": "CAND",
+"mfe_price": 12.951994592897695,
+"pivot": 10.35,
+"regime_on": true,
+"shares": 54,
+"stop": 9.43,
+"ticker": "OKLL"
+}
+],
+"2026-10-01": [
+{
+"adr_mult": 0.5690205383056914,
+"adr_pct": 8.047293274634129,
+"asof": "2026-10-01",
+"close": 12.03,
+"kind": "CAND",
+"mfe_price": 14.86196781742401,
+"pivot": 12.3977,
+"regime_on": true,
+"shares": 88,
+"stop": 11.83,
+"ticker": "PURR"
+},
+{
+"adr_mult": 0.7565563027737394,
+"adr_pct": 10.115653252020516,
+"asof": "2026-10-01",
+"close": 9.11,
+"kind": "CAND",
+"mfe_price": 12.248595026184088,
+"pivot": 9.8,
+"regime_on": true,
+"shares": 66,
+"stop": 9.05,
+"ticker": "OKLL"
+}
+],
+"2026-10-02": [],
+"2026-10-05": [],
+"2026-10-06": [
+{
+"adr_mult": 0.8247039982802207,
+"adr_pct": 6.504529109937431,
+"asof": "2026-10-06",
+"close": 32.94,
+"kind": "CAND",
+"mfe_price": 39.09109174844051,
+"pivot": 33.68,
+"regime_on": true,
+"shares": 27,
+"stop": 31.8733,
+"ticker": "FBL"
+},
+{
+"adr_mult": 0.8334436257493295,
+"adr_pct": 6.651414104985927,
+"asof": "2026-10-06",
+"close": 31.73,
+"kind": "CAND",
+"mfe_price": 37.804493974925656,
+"pivot": 32.47,
+"regime_on": true,
+"shares": 27,
+"stop": 30.67,
+"ticker": "METU"
+}
+],
+"2026-10-07": [
+{
+"adr_mult": 0.7589095170600689,
+"adr_pct": 3.8648984954732617,
+"asof": "2026-10-07",
+"close": 93.1,
+"kind": "CAND",
+"mfe_price": 103.82798246120362,
+"pivot": 94.78,
+"regime_on": true,
+"shares": 17,
+"stop": 92.0,
+"ticker": "ESTC"
+}
+],
+"2026-10-08": [],
+"2026-10-09": [],
+"2026-10-12": [],
+"2026-10-13": [],
+"2026-10-14": [],
+"2026-10-15": [],
+"2026-10-16": [],
+"2026-10-19": [],
+"2026-10-20": [],
+"2026-10-21": [],
+"2026-10-22": [],
+"2026-10-23": [],
+"2026-10-26": [],
+"2026-10-27": [],
+"2026-10-28": [],
+"2026-10-29": [],
+"2026-10-30": [],
+"2026-11-02": [],
+"2026-11-03": [],
+"2026-11-04": [],
+"2026-11-05": [],
+"2026-11-06": [],
+"2026-11-09": [
+{
+"adr_mult": 0.7962148831801625,
+"adr_pct": 5.4128155612347575,
+"asof": "2026-11-09",
+"close": 44.47,
+"kind": "CAND",
+"mfe_price": 50.5061810513493,
+"pivot": 44.55,
+"regime_on": false,
+"shares": 26,
+"stop": 42.63,
+"ticker": "INTA"
+}
+],
+"2026-11-10": [],
+"2026-11-11": [],
+"2026-11-12": [
+{
+"adr_mult": 0.6013072856083183,
+"adr_pct": 5.4792517141165735,
+"asof": "2026-11-12",
+"close": 96.28,
+"kind": "CAND",
+"mfe_price": 109.75307780113013,
+"pivot": 96.67,
+"regime_on": false,
+"shares": 15,
+"stop": 93.485,
+"ticker": "KNSA"
+},
+{
+"adr_mult": 0.972315837818829,
+"adr_pct": 6.039686892944276,
+"asof": "2026-11-12",
+"close": 8.69,
+"kind": "CAND",
+"mfe_price": 10.273671580326168,
+"pivot": 8.94,
+"regime_on": false,
+"shares": 95,
+"stop": 8.415,
+"ticker": "TDOC"
+}
+],
+"2026-11-13": [
+{
+"adr_mult": 0.43929809474760473,
+"adr_pct": 9.49507697390724,
+"asof": "2026-11-13",
+"close": 223.37,
+"kind": "CAND",
+"mfe_price": 285.608145630462,
+"pivot": 231.35,
+"regime_on": false,
+"shares": 5,
+"stop": 221.7,
+"ticker": "MRNA"
+},
+{
+"adr_mult": 0.5091244380180463,
+"adr_pct": 5.196180831156379,
+"asof": "2026-11-13",
+"close": 14.73,
+"kind": "CAND",
+"mfe_price": 17.060586477926986,
+"pivot": 15.12,
+"regime_on": false,
+"shares": 125,
+"stop": 14.72,
+"ticker": "DXC"
+},
+{
+"adr_mult": 0.5179342133973761,
+"adr_pct": 5.850748901922951,
+"asof": "2026-11-13",
+"close": 8.8,
+"kind": "CAND",
+"mfe_price": 10.197615266088498,
+"pivot": 8.91,
+"regime_on": false,
+"shares": 185,
+"stop": 8.64,
+"ticker": "TDOC"
+},
+{
+"adr_mult": 0.601769270460584,
+"adr_pct": 3.7571733797887577,
+"asof": "2026-11-13",
+"close": 250.49,
+"kind": "CAND",
+"mfe_price": 278.4022840088041,
+"pivot": 254.76,
+"regime_on": false,
+"shares": 8,
+"stop": 249.0,
+"ticker": "ACN"
+},
+{
+"adr_mult": 0.6878885839008702,
+"adr_pct": 5.141788328429531,
+"asof": "2026-11-13",
+"close": 46.16,
+"kind": "CAND",
+"mfe_price": 52.57465131037457,
+"pivot": 46.65,
+"regime_on": false,
+"shares": 30,
+"stop": 45.0,
+"ticker": "INTA"
+},
+{
+"adr_mult": 0.9391962786791862,
+"adr_pct": 5.062939247830733,
+"asof": "2026-11-13",
+"close": 337.97,
+"kind": "CAND",
+"mfe_price": 385.42120466978974,
+"pivot": 342.58,
+"regime_on": false,
+"shares": 3,
+"stop": 326.29,
+"ticker": "CRL"
+}
+],
+"2026-11-16": [
+{
+"adr_mult": 0.3976073331590658,
+"adr_pct": 9.2253044729277,
+"asof": "2026-11-16",
+"close": 215.27,
+"kind": "CAND",
+"mfe_price": 270.85646387900175,
+"pivot": 220.5914,
+"regime_on": false,
+"shares": 6,
+"stop": 212.5,
+"ticker": "MRNA"
+},
+{
+"adr_mult": 0.5396831549359543,
+"adr_pct": 4.71928179856324,
+"asof": "2026-11-16",
+"close": 14.65,
+"kind": "CAND",
+"mfe_price": 16.659168605533722,
+"pivot": 14.92,
+"regime_on": false,
+"shares": 131,
+"stop": 14.54,
+"ticker": "DXC"
+},
+{
+"adr_mult": 0.5493736884285412,
+"adr_pct": 5.8618369442892035,
+"asof": "2026-11-16",
+"close": 8.7,
+"kind": "CAND",
+"mfe_price": 10.131368246836898,
+"pivot": 8.85,
+"regime_on": false,
+"shares": 175,
+"stop": 8.565,
+"ticker": "TDOC"
+},
+{
+"adr_mult": 0.6953719918629481,
+"adr_pct": 5.064317951021303,
+"asof": "2026-11-16",
+"close": 335.52,
+"kind": "CAND",
+"mfe_price": 380.5049825765745,
+"pivot": 338.2,
+"regime_on": false,
+"shares": 4,
+"stop": 326.29,
+"ticker": "CRL"
+},
+{
+"adr_mult": 0.7737758660389791,
+"adr_pct": 3.7637099533196348,
+"asof": "2026-11-16",
+"close": 53.96,
+"kind": "CAND",
+"mfe_price": 60.0474221534339,
+"pivot": 54.94,
+"regime_on": false,
+"shares": 31,
+"stop": 53.34,
+"ticker": "BLKB"
+}
+],
+"2026-11-17": [
+{
+"adr_mult": 0.5736045761768446,
+"adr_pct": 5.269872392208563,
+"asof": "2026-11-17",
+"close": 243.25,
+"kind": "CAND",
+"mfe_price": 279.2865843793958,
+"pivot": 247.12,
+"regime_on": false,
+"shares": 6,
+"stop": 239.65,
+"ticker": "GKOS"
+},
+{
+"adr_mult": 0.7441128528476258,
+"adr_pct": 5.001398142338965,
+"asof": "2026-11-17",
+"close": 332.16,
+"kind": "CAND",
+"mfe_price": 383.557836929113,
+"pivot": 341.385,
+"regime_on": false,
+"shares": 3,
+"stop": 328.68,
+"ticker": "CRL"
+}
+],
+"2026-11-18": [
+{
+"adr_mult": 0.5666927667323063,
+"adr_pct": 6.226924019067953,
+"asof": "2026-11-18",
+"close": 157.38,
+"kind": "CAND",
+"mfe_price": 185.39339113918084,
+"pivot": 160.68,
+"regime_on": false,
+"shares": 8,
+"stop": 155.01,
+"ticker": "HRI"
+},
+{
+"adr_mult": 0.6305936543731178,
+"adr_pct": 4.6141262475247125,
+"asof": "2026-11-18",
+"close": 333.25,
+"kind": "CAND",
+"mfe_price": 377.1118979167911,
+"pivot": 338.53,
+"regime_on": false,
+"shares": 5,
+"stop": 328.68,
+"ticker": "CRL"
+}
+],
+"2026-11-19": [
+{
+"adr_mult": 0.5886968974852531,
+"adr_pct": 5.486210414079792,
+"asof": "2026-11-19",
+"close": 238.1,
+"kind": "CAND",
+"mfe_price": 271.77281913249465,
+"pivot": 239.34,
+"regime_on": false,
+"shares": 6,
+"stop": 231.61,
+"ticker": "GKOS"
+},
+{
+"adr_mult": 0.6375415699283088,
+"adr_pct": 3.382657783765219,
+"asof": "2026-11-19",
+"close": 689.65,
+"kind": "CAND",
+"mfe_price": 757.1750555881173,
+"pivot": 698.79,
+"regime_on": false,
+"shares": 3,
+"stop": 683.72,
+"ticker": "IDXX"
+}
+],
+"2026-11-20": [],
+"2026-11-23": [],
+"2026-11-24": [],
+"2026-11-25": [],
+"2026-11-27": [],
+"2026-11-30": [
+{
+"adr_mult": 0.3436976099426165,
+"adr_pct": 5.397481610404698,
+"asof": "2026-11-30",
+"close": 39.59,
+"kind": "CAND",
+"mfe_price": 45.20804687354437,
+"pivot": 39.89,
+"regime_on": false,
+"shares": 62,
+"stop": 39.15,
+"ticker": "DRIP"
+}
+],
+"2026-12-01": [],
+"2026-12-02": [
+{
+"adr_mult": 0.5092435373841878,
+"adr_pct": 3.4121687550640774,
+"asof": "2026-12-02",
+"close": 110.16,
+"kind": "CAND",
+"mfe_price": 119.80205155789481,
+"pivot": 110.4899,
+"regime_on": false,
+"shares": 22,
+"stop": 108.57,
+"ticker": "CLX"
+},
+{
+"adr_mult": 0.6329874384035997,
+"adr_pct": 3.8502143690257826,
+"asof": "2026-12-02",
+"close": 25.69,
+"kind": "CAND",
+"mfe_price": 28.30834262355112,
+"pivot": 25.85,
+"regime_on": false,
+"shares": 79,
+"stop": 25.22,
+"ticker": "GME"
+}
+],
+"2026-12-03": [
+{
+"adr_mult": 0.7242977246890818,
+"adr_pct": 5.758480427571695,
+"asof": "2026-12-03",
+"close": 49.32,
+"kind": "CAND",
+"mfe_price": 56.82616471141079,
+"pivot": 49.75,
+"regime_on": false,
+"shares": 24,
+"stop": 47.675,
+"ticker": "AZTA"
+},
+{
+"adr_mult": 0.7946265199889729,
+"adr_pct": 4.961418333648274,
+"asof": "2026-12-03",
+"close": 120.39,
+"kind": "CAND",
+"mfe_price": 135.8169655034462,
+"pivot": 120.99,
+"regime_on": false,
+"shares": 10,
+"stop": 116.22,
+"ticker": "RYTM"
+}
+],
+"2026-12-04": [
+{
+"adr_mult": 0.7343026204121303,
+"adr_pct": 5.588144730868517,
+"asof": "2026-12-04",
+"close": 49.48,
+"kind": "CAND",
+"mfe_price": 56.577020997789674,
+"pivot": 49.715,
+"regime_on": false,
+"shares": 24,
+"stop": 47.675,
+"ticker": "AZTA"
+}
+],
+"2026-12-07": [
+{
+"adr_mult": 0.5018648827847115,
+"adr_pct": 5.457711531109473,
+"asof": "2026-12-07",
+"close": 48.75,
+"kind": "CAND",
+"mfe_price": 56.13882683926644,
+"pivot": 49.47,
+"regime_on": false,
+"shares": 36,
+"stop": 48.115,
+"ticker": "AZTA"
+},
+{
+"adr_mult": 0.8984051817132417,
+"adr_pct": 12.641668760818337,
+"asof": "2026-12-07",
+"close": 17.27,
+"kind": "CAND",
+"mfe_price": 23.686098391979446,
+"pivot": 18.05,
+"regime_on": false,
+"shares": 24,
+"stop": 16.0,
+"ticker": "SLS"
+}
+],
+"2026-12-08": [
+{
+"adr_mult": 0.5513017442986242,
+"adr_pct": 12.379344458374273,
+"asof": "2026-12-08",
+"close": 16.7,
+"kind": "CAND",
+"mfe_price": 22.57675998242669,
+"pivot": 17.29,
+"regime_on": false,
+"shares": 42,
+"stop": 16.11,
+"ticker": "SLS"
+}
+],
+"2026-12-09": [
+{
+"adr_mult": 0.551863910360298,
+"adr_pct": 5.828343679521303,
+"asof": "2026-12-09",
+"close": 164.55,
+"kind": "CAND",
+"mfe_price": 192.32257014320768,
+"pivot": 168.12,
+"regime_on": false,
+"shares": 9,
+"stop": 162.7125,
+"ticker": "KYMR"
+}
+],
+"2026-12-10": [
+{
+"adr_mult": 0.8873358575789233,
+"adr_pct": 12.61161554942839,
+"asof": "2026-12-10",
+"close": 16.77,
+"kind": "CAND",
+"mfe_price": 23.790735239845787,
+"pivot": 18.14,
+"regime_on": false,
+"shares": 24,
+"stop": 16.11,
+"ticker": "SLS"
+}
+]
+}
