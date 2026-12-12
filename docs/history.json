@@ -810,5 +810,20 @@
 "stop": 16.11,
 "ticker": "SLS"
 }
+],
+"2026-12-11": [
+{
+"adr_mult": 0.42543857928965007,
+"adr_pct": 12.634194676012877,
+"asof": "2026-12-11",
+"close": 16.56,
+"kind": "CAND",
+"mfe_price": 22.21325382186298,
+"pivot": 16.93,
+"regime_on": false,
+"shares": 54,
+"stop": 16.02,
+"ticker": "SLS"
+}
 ]
 }

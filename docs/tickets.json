@@ -1,0 +1,120 @@
+{
+ "made": "2026-12-12T03:55:57-05:00",
+ "asof": "2026-12-11",
+ "entry_date": "2026-12-14",
+ "regime_on": false,
+ "cands": [
+  {
+   "sym": "SLS",
+   "pivot": 16.93,
+   "stop": 16.02,
+   "adr_mult": 0.42543857928965007,
+   "adr_pct": 12.634194676012877,
+   "partial_date": "2026-12-18",
+   "plan": {
+    "priced_et": "Sat 12 Dec 03:55",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 16.93,
+     "tgt": 22.21325382186298,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 16.56,
+    "is_etf": false,
+    "A": {
+     "entry": 16.56,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 16.93",
+     "target": 22.21325382186298,
+     "risk_per_share": -0.37,
+     "reward_per_share": 5.65,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-01-15",
+     "dte": 35,
+     "long": {
+      "occ": "SLS270115C00016000",
+      "strike": 16.0,
+      "bid": 2.0,
+      "ask": 2.55,
+      "mid": 2.27,
+      "delta": 0.618980822,
+      "oi": 2643
+     },
+     "short": {
+      "occ": "SLS270115C00022000",
+      "strike": 22.0,
+      "bid": 0.3,
+      "ask": 1.05,
+      "mid": 0.68,
+      "delta": 0.248477616,
+      "oi": 3166
+     },
+     "debit": 1.59,
+     "natural": 2.25,
+     "width": 6.0,
+     "max_loss": 159,
+     "max_gain": 441,
+     "rr": 2.77,
+     "breakeven": 17.59,
+     "be_move_pct": 6.22,
+     "net_delta": 0.37,
+     "qty_for_budget": 3,
+     "limit_hint": 1.76
+    },
+    "C": {
+     "name": "Cheaper call spread (at-the-money -> +GEX)",
+     "right": "C",
+     "expiry": "2027-01-15",
+     "dte": 35,
+     "long": {
+      "occ": "SLS270115C00017000",
+      "strike": 17.0,
+      "bid": 1.25,
+      "ask": 2.55,
+      "mid": 1.9,
+      "delta": 0.539097053,
+      "oi": 5165
+     },
+     "short": {
+      "occ": "SLS270115C00022000",
+      "strike": 22.0,
+      "bid": 0.3,
+      "ask": 1.05,
+      "mid": 0.68,
+      "delta": 0.248477616,
+      "oi": 3166
+     },
+     "debit": 1.22,
+     "natural": 2.25,
+     "width": 5.0,
+     "max_loss": 122,
+     "max_gain": 378,
+     "rr": 3.1,
+     "breakeven": 18.22,
+     "be_move_pct": 10.02,
+     "net_delta": 0.29,
+     "qty_for_budget": 4,
+     "limit_hint": 1.48
+    },
+    "best": "C",
+    "best_why": "highest reward/risk (3.10) that fits the $500 cap - 4 spread(s) for about $488 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  }
+ ]
+}
