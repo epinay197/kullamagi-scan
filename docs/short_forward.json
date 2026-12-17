@@ -1,0 +1,32 @@
+{
+ "panel_end": "2026-12-16",
+ "start": "2026-12-16",
+ "bear_on": true,
+ "latest": [
+  {
+   "sym": "AMBA",
+   "pivot": 31.25,
+   "stop": 33.24,
+   "close": 33.02,
+   "adr_mult": 0.88,
+   "drop": -47.0,
+   "base": 14
+  }
+ ],
+ "ledger": [
+  {
+   "sym": "UMAC",
+   "date": "2026-12-16",
+   "entry": 9.69,
+   "R": 0.054,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  }
+ ],
+ "n": 1,
+ "n_closed": 0,
+ "mean_R": 0.054,
+ "ctl_n": 8,
+ "ctl_mean_R": -0.646
+}

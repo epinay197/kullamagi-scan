@@ -1,13 +1,87 @@
 {
- "panel_end": "2026-12-15",
+ "panel_end": "2026-12-16",
  "start": "2026-12-14",
  "decide_n": 150,
- "events": [],
- "n": 0,
+ "events": [
+  {
+   "ticker": "ALKS",
+   "date": "2026-12-16",
+   "entry": 67.94,
+   "stop": 65.24,
+   "gap": 14.7,
+   "vol_x": 6.6,
+   "R": -0.016,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "ticker": "EXK",
+   "date": "2026-12-16",
+   "entry": 7.79,
+   "stop": 7.35,
+   "gap": 16.1,
+   "vol_x": 5.1,
+   "R": -0.032,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "ticker": "JBL",
+   "date": "2026-12-16",
+   "entry": 287.56,
+   "stop": 275.82,
+   "gap": 20.8,
+   "vol_x": 3.9,
+   "R": -0.013,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  }
+ ],
+ "n": 3,
  "n_closed": 0,
- "mean_R": null,
+ "mean_R": -0.02,
  "mean_R_closed": null,
- "ctl_n": 0,
- "ctl_mean_R": null,
- "latest": []
+ "ctl_n": 15,
+ "ctl_mean_R": -0.017,
+ "latest": [
+  {
+   "ticker": "ALKS",
+   "date": "2026-12-16",
+   "entry": 67.94,
+   "stop": 65.24,
+   "gap": 14.7,
+   "vol_x": 6.6,
+   "R": -0.016,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "ticker": "EXK",
+   "date": "2026-12-16",
+   "entry": 7.79,
+   "stop": 7.35,
+   "gap": 16.1,
+   "vol_x": 5.1,
+   "R": -0.032,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "ticker": "JBL",
+   "date": "2026-12-16",
+   "entry": 287.56,
+   "stop": 275.82,
+   "gap": 20.8,
+   "vol_x": 3.9,
+   "R": -0.013,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  }
+ ]
 }
