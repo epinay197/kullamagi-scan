@@ -1,16 +1,16 @@
 {
- "panel_end": "2026-12-16",
+ "panel_end": "2026-12-17",
  "start": "2026-12-16",
  "bear_on": true,
  "latest": [
   {
-   "sym": "AMBA",
-   "pivot": 31.25,
-   "stop": 33.24,
-   "close": 33.02,
-   "adr_mult": 0.88,
-   "drop": -47.0,
-   "base": 14
+   "sym": "VSXY",
+   "pivot": 78.09,
+   "stop": 82.46,
+   "close": 79.79,
+   "adr_mult": 0.87,
+   "drop": -39.0,
+   "base": 10
   }
  ],
  "ledger": [
@@ -18,15 +18,15 @@
    "sym": "UMAC",
    "date": "2026-12-16",
    "entry": 9.69,
-   "R": 0.054,
-   "exit": "timeout",
-   "held": 0,
-   "closed": false
+   "R": -1.043,
+   "exit": "stop",
+   "held": 1,
+   "closed": true
   }
  ],
  "n": 1,
- "n_closed": 0,
- "mean_R": 0.054,
- "ctl_n": 8,
- "ctl_mean_R": -0.646
+ "n_closed": 1,
+ "mean_R": -1.043,
+ "ctl_n": 9,
+ "ctl_mean_R": -1.039
 }

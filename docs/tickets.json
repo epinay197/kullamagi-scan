@@ -1,7 +1,156 @@
 {
- "made": "2026-12-17T03:00:59-05:00",
- "asof": "2026-12-16",
- "entry_date": "2026-12-17",
+ "made": "2026-12-18T03:01:05-05:00",
+ "asof": "2026-12-17",
+ "entry_date": "2026-12-18",
  "regime_on": false,
- "cands": []
+ "cands": [
+  {
+   "sym": "WING",
+   "pivot": 154.1,
+   "stop": 148.67,
+   "adr_mult": 0.6094536600699609,
+   "adr_pct": 5.781712620825713,
+   "partial_date": "2026-12-24",
+   "plan": {
+    "priced_et": "Fri 18 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 154.1,
+     "tgt": 176.1067592972703,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 150.9,
+    "is_etf": false,
+    "A": {
+     "entry": 150.9,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 154.1",
+     "target": 176.1067592972703,
+     "risk_per_share": -3.2,
+     "reward_per_share": 25.21,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 64,
+     "long": {
+      "occ": "WING270219C00150000",
+      "strike": 150.0,
+      "bid": 13.9,
+      "ask": 22.0,
+      "mid": 17.95,
+      "delta": 0.566347955,
+      "oi": 0
+     },
+     "short": {
+      "occ": "WING270219C00175000",
+      "strike": 175.0,
+      "bid": 5.8,
+      "ask": 12.9,
+      "mid": 9.35,
+      "delta": 0.360471777,
+      "oi": 0
+     },
+     "debit": 8.6,
+     "natural": 16.2,
+     "width": 25.0,
+     "max_loss": 860,
+     "max_gain": 1640,
+     "rr": 1.91,
+     "breakeven": 158.6,
+     "be_move_pct": 5.1,
+     "net_delta": 0.21,
+     "qty_for_budget": 0,
+     "limit_hint": 10.5
+    },
+    "C": {
+     "name": "Cheaper call spread (at-the-money -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 64,
+     "long": {
+      "occ": "WING270219C00155000",
+      "strike": 155.0,
+      "bid": 12.8,
+      "ask": 19.7,
+      "mid": 16.25,
+      "delta": 0.523118968,
+      "oi": 0
+     },
+     "short": {
+      "occ": "WING270219C00175000",
+      "strike": 175.0,
+      "bid": 5.8,
+      "ask": 12.9,
+      "mid": 9.35,
+      "delta": 0.360471777,
+      "oi": 0
+     },
+     "debit": 6.9,
+     "natural": 13.9,
+     "width": 20.0,
+     "max_loss": 690,
+     "max_gain": 1310,
+     "rr": 1.9,
+     "breakeven": 161.9,
+     "be_move_pct": 7.29,
+     "net_delta": 0.16,
+     "qty_for_budget": 0,
+     "limit_hint": 8.65
+    },
+    "D": {
+     "name": "Cap-sized call spread (fits the $500 cap)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 64,
+     "long": {
+      "occ": "WING270219C00155000",
+      "strike": 155.0,
+      "bid": 12.8,
+      "ask": 19.7,
+      "mid": 16.25,
+      "delta": 0.523118968,
+      "oi": 0
+     },
+     "short": {
+      "occ": "WING270219C00165000",
+      "strike": 165.0,
+      "bid": 8.9,
+      "ask": 15.8,
+      "mid": 12.35,
+      "delta": 0.438700027,
+      "oi": 0
+     },
+     "debit": 3.9,
+     "natural": 10.8,
+     "width": 10.0,
+     "max_loss": 390,
+     "max_gain": 610,
+     "rr": 1.56,
+     "breakeven": 158.9,
+     "be_move_pct": 5.3,
+     "net_delta": 0.08,
+     "qty_for_budget": 1,
+     "limit_hint": 5.62
+    },
+    "best": "D",
+    "best_why": "highest reward/risk (1.56) that fits the $500 cap - 1 spread(s) for about $390 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)",
+     "One spread: B risks $860, C risks $690 - above the $500 per-order cap; D fits"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  }
+ ]
 }

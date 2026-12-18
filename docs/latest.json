@@ -1,8 +1,10 @@
 {
-  "asof": "2026-12-16",
-  "page": "scan_2026-12-16.html",
-  "candidates": 0,
+  "asof": "2026-12-17",
+  "page": "scan_2026-12-17.html",
+  "candidates": 1,
   "regime_on": false,
-  "entry_session": "2026-12-17",
-  "tickers": []
+  "entry_session": "2026-12-18",
+  "tickers": [
+    "WING"
+  ]
 }
