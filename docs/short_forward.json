@@ -1,16 +1,25 @@
 {
- "panel_end": "2026-12-17",
+ "panel_end": "2026-12-18",
  "start": "2026-12-16",
- "bear_on": true,
+ "bear_on": false,
  "latest": [
   {
-   "sym": "VSXY",
-   "pivot": 78.09,
-   "stop": 82.46,
-   "close": 79.79,
-   "adr_mult": 0.87,
-   "drop": -39.0,
-   "base": 10
+   "sym": "BEX",
+   "pivot": 14.5,
+   "stop": 15.53,
+   "close": 15.13,
+   "adr_mult": 0.47,
+   "drop": -67.0,
+   "base": 16
+  },
+  {
+   "sym": "DLLL",
+   "pivot": 10.2,
+   "stop": 10.88,
+   "close": 10.8,
+   "adr_mult": 0.5,
+   "drop": -70.0,
+   "base": 16
   }
  ],
  "ledger": [
@@ -22,11 +31,20 @@
    "exit": "stop",
    "held": 1,
    "closed": true
+  },
+  {
+   "sym": "VSXY",
+   "date": "2026-12-18",
+   "entry": 78.05,
+   "R": -0.99,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
   }
  ],
- "n": 1,
+ "n": 2,
  "n_closed": 1,
- "mean_R": -1.043,
- "ctl_n": 9,
- "ctl_mean_R": -1.039
+ "mean_R": -1.016,
+ "ctl_n": 13,
+ "ctl_mean_R": -1.234
 }
