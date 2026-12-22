@@ -1,28 +1,28 @@
 {
- "panel_end": "2026-12-18",
+ "panel_end": "2026-12-21",
  "start": "2026-12-16",
  "bear_on": false,
  "latest": [
   {
-   "sym": "BEX",
-   "pivot": 14.5,
-   "stop": 15.53,
-   "close": 15.13,
-   "adr_mult": 0.47,
-   "drop": -67.0,
-   "base": 16
-  },
-  {
    "sym": "DLLL",
-   "pivot": 10.2,
-   "stop": 10.88,
-   "close": 10.8,
-   "adr_mult": 0.5,
+   "pivot": 10.33,
+   "stop": 11.19,
+   "close": 10.87,
+   "adr_mult": 0.67,
    "drop": -70.0,
-   "base": 16
+   "base": 17
   }
  ],
  "ledger": [
+  {
+   "sym": "BEX",
+   "date": "2026-12-21",
+   "entry": 14.49,
+   "R": -0.289,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
   {
    "sym": "UMAC",
    "date": "2026-12-16",
@@ -36,15 +36,15 @@
    "sym": "VSXY",
    "date": "2026-12-18",
    "entry": 78.05,
-   "R": -0.99,
+   "R": 0.04,
    "exit": "timeout",
-   "held": 0,
+   "held": 1,
    "closed": false
   }
  ],
- "n": 2,
+ "n": 3,
  "n_closed": 1,
- "mean_R": -1.016,
- "ctl_n": 13,
- "ctl_mean_R": -1.234
+ "mean_R": -0.431,
+ "ctl_n": 22,
+ "ctl_mean_R": -0.856
 }
