@@ -1,7 +1,38 @@
 {
- "made": "2026-12-23T03:01:08-05:00",
- "asof": "2026-12-22",
- "entry_date": "2026-12-23",
- "regime_on": false,
- "cands": []
+ "made": "2026-12-24T03:01:02-05:00",
+ "asof": "2026-12-23",
+ "entry_date": "2026-12-24",
+ "regime_on": true,
+ "cands": [
+  {
+   "sym": "ULCC",
+   "pivot": 8.31,
+   "stop": 7.96,
+   "adr_mult": 0.715009378305172,
+   "adr_pct": 5.974692950607419,
+   "partial_date": "2026-12-31",
+   "plan": {
+    "priced_et": "Thu 24 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 8.31,
+     "tgt": 9.536347550962828,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "error": "RuntimeError: Tastytrade OAuth refresh failed (HTTP 400): invalid_grant: Grant deactivated",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)",
+     "No priced option spread - see the note under the card"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  }
+ ]
 }
