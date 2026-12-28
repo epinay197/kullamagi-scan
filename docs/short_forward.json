@@ -1,34 +1,106 @@
 {
- "panel_end": "2026-12-23",
+ "panel_end": "2026-12-24",
  "start": "2026-12-16",
  "bear_on": false,
  "latest": [
   {
-   "sym": "CLMT",
-   "pivot": 28.25,
-   "stop": 28.94,
-   "close": 28.41,
-   "adr_mult": 0.48,
-   "drop": -48.0,
-   "base": 19
+   "sym": "AEHR",
+   "pivot": 50.2,
+   "stop": 53.84,
+   "close": 50.7,
+   "adr_mult": 0.95,
+   "drop": -37.0,
+   "base": 20
   },
   {
-   "sym": "MSBT",
-   "pivot": 13.2,
-   "stop": 13.55,
-   "close": 13.52,
-   "adr_mult": 0.72,
-   "drop": -40.0,
-   "base": 12
+   "sym": "AGQ",
+   "pivot": 30.43,
+   "stop": 31.21,
+   "close": 30.6,
+   "adr_mult": 0.54,
+   "drop": -52.0,
+   "base": 20
+  },
+  {
+   "sym": "GDXU",
+   "pivot": 55.08,
+   "stop": 57.62,
+   "close": 55.78,
+   "adr_mult": 0.55,
+   "drop": -52.0,
+   "base": 20
+  },
+  {
+   "sym": "KORU",
+   "pivot": 6.54,
+   "stop": 6.79,
+   "close": 6.62,
+   "adr_mult": 0.5,
+   "drop": -62.0,
+   "base": 20
   },
   {
    "sym": "NBIS",
-   "pivot": 90.72,
-   "stop": 106.65,
-   "close": 95.31,
-   "adr_mult": 2.1,
+   "pivot": 94.52,
+   "stop": 97.6,
+   "close": 95.17,
+   "adr_mult": 0.42,
    "drop": -53.0,
-   "base": 19
+   "base": 20
+  },
+  {
+   "sym": "PLAB",
+   "pivot": 18.92,
+   "stop": 19.29,
+   "close": 19.02,
+   "adr_mult": 0.45,
+   "drop": -33.0,
+   "base": 11
+  },
+  {
+   "sym": "SNDK",
+   "pivot": 86.44,
+   "stop": 91.51,
+   "close": 87.46,
+   "adr_mult": 0.78,
+   "drop": -95.0,
+   "base": 20
+  },
+  {
+   "sym": "SOXL",
+   "pivot": 37.94,
+   "stop": 40.6,
+   "close": 38.77,
+   "adr_mult": 0.61,
+   "drop": -70.0,
+   "base": 20
+  },
+  {
+   "sym": "UCTT",
+   "pivot": 35.8,
+   "stop": 37.24,
+   "close": 36.01,
+   "adr_mult": 0.72,
+   "drop": -37.0,
+   "base": 20
+  },
+  {
+   "sym": "USD",
+   "pivot": 43.92,
+   "stop": 45.44,
+   "close": 44.52,
+   "adr_mult": 0.48,
+   "drop": -52.0,
+   "base": 20
+  },
+  {
+   "sym": "VSXY",
+   "pivot": 76.8,
+   "stop": 78.92,
+   "close": 77.17,
+   "adr_mult": 0.44,
+   "drop": -39.0,
+   "base": 15
   }
  ],
  "ledger": [
@@ -63,33 +135,33 @@
    "sym": "UMAC",
    "date": "2026-12-23",
    "entry": 11.59,
-   "R": -0.088,
-   "exit": "timeout",
-   "held": 0,
-   "closed": false
+   "R": -1.043,
+   "exit": "stop",
+   "held": 1,
+   "closed": true
   },
   {
    "sym": "VSXY",
    "date": "2026-12-18",
    "entry": 78.05,
-   "R": 0.191,
+   "R": 0.345,
    "exit": "timeout",
-   "held": 3,
+   "held": 4,
    "closed": false
   },
   {
    "sym": "VSXY",
    "date": "2026-12-23",
    "entry": 75.43,
-   "R": -0.888,
-   "exit": "timeout",
-   "held": 0,
-   "closed": false
+   "R": -1.037,
+   "exit": "stop",
+   "held": 1,
+   "closed": true
   }
  ],
  "n": 6,
- "n_closed": 3,
- "mean_R": -0.647,
- "ctl_n": 31,
- "ctl_mean_R": -0.565
+ "n_closed": 5,
+ "mean_R": -0.806,
+ "ctl_n": 30,
+ "ctl_mean_R": -0.533
 }

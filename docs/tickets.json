@@ -1,29 +1,118 @@
 {
- "made": "2026-12-24T03:01:02-05:00",
- "asof": "2026-12-23",
- "entry_date": "2026-12-24",
+ "made": "2026-12-28T09:31:21-05:00",
+ "asof": "2026-12-24",
+ "entry_date": "2026-12-28",
  "regime_on": true,
  "cands": [
   {
-   "sym": "ULCC",
-   "pivot": 8.31,
-   "stop": 7.96,
-   "adr_mult": 0.715009378305172,
-   "adr_pct": 5.974692950607419,
-   "partial_date": "2026-12-31",
+   "sym": "CHWY",
+   "pivot": 27.16,
+   "stop": 26.62,
+   "adr_mult": 0.41158425693243345,
+   "adr_pct": 4.785918092821658,
+   "partial_date": "2027-01-04",
    "plan": {
-    "priced_et": "Thu 24 Dec 03:01",
-    "price_note": "tastytrade, last session's quote (market closed)",
+    "priced_et": "Mon 28 Dec 09:31",
+    "price_note": "tastytrade live",
     "risk_usd": 500.0,
     "lv": {
      "dir": "LONG",
      "right": "C",
-     "trig": 8.31,
-     "tgt": 9.536347550962828,
+     "trig": 27.16,
+     "tgt": 30.370642724405595,
      "trig_name": "PTrans",
      "tgt_name": "+GEX"
     },
-    "error": "RuntimeError: Tastytrade OAuth refresh failed (HTTP 400): invalid_grant: Grant deactivated",
+    "price": 26.92,
+    "is_etf": false,
+    "A": {
+     "entry": 26.92,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 27.16",
+     "target": 30.370642724405595,
+     "risk_per_share": -0.24,
+     "reward_per_share": 3.45,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "CHWY270219C00025000",
+      "strike": 25.0,
+      "bid": 2.78,
+      "ask": 3.05,
+      "mid": 2.92,
+      "delta": 0.688742613,
+      "oi": 94
+     },
+     "short": {
+      "occ": "CHWY270219C00030000",
+      "strike": 30.0,
+      "bid": 0.6,
+      "ask": 0.72,
+      "mid": 0.66,
+      "delta": 0.265588593,
+      "oi": 564
+     },
+     "debit": 2.26,
+     "natural": 2.45,
+     "width": 5.0,
+     "max_loss": 226,
+     "max_gain": 274,
+     "rr": 1.21,
+     "breakeven": 27.26,
+     "be_move_pct": 1.26,
+     "net_delta": 0.42,
+     "qty_for_budget": 2,
+     "limit_hint": 2.31
+    },
+    "best": "B",
+    "best_why": "highest reward/risk (1.21) that fits the $500 cap - 2 spread(s) for about $452 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)"
+    ],
+    "note": "tastytrade live"
+   }
+  },
+  {
+   "sym": "SLGL",
+   "pivot": 258.01,
+   "stop": 233.39,
+   "adr_mult": 0.8863056353971134,
+   "adr_pct": 10.76581297051526,
+   "partial_date": "2027-01-04",
+   "plan": {
+    "priced_et": "Mon 28 Dec 09:31",
+    "price_note": "tastytrade live",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 258.01,
+     "tgt": 326.61887889170924,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 251.51,
+    "is_etf": false,
+    "A": {
+     "entry": 251.51,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 258.01",
+     "target": 326.61887889170924,
+     "risk_per_share": -6.5,
+     "reward_per_share": 75.11,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "error": "RuntimeError: no expiry 30+ days out",
     "verdict": "SKIP",
     "pro": [],
     "con": [
@@ -31,7 +120,7 @@
      "Reward/risk to +GEX 0.00 (below 3.0)",
      "No priced option spread - see the note under the card"
     ],
-    "note": "tastytrade, last session's quote (market closed)"
+    "note": "tastytrade live"
    }
   }
  ]

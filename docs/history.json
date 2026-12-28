@@ -861,5 +861,33 @@
 "stop": 7.955,
 "ticker": "ULCC"
 }
+],
+"2026-12-24": [
+{
+"adr_mult": 0.41158425693243345,
+"adr_pct": 4.785918092821658,
+"asof": "2026-12-24",
+"close": 26.86,
+"kind": "CAND",
+"mfe_price": 30.370642724405595,
+"pivot": 27.16,
+"regime_on": true,
+"shares": 92,
+"stop": 26.625,
+"ticker": "CHWY"
+},
+{
+"adr_mult": 0.8863056353971134,
+"adr_pct": 10.76581297051526,
+"asof": "2026-12-24",
+"close": 254.98,
+"kind": "CAND",
+"mfe_price": 326.61887889170924,
+"pivot": 258.01,
+"regime_on": true,
+"shares": 2,
+"stop": 233.3912,
+"ticker": "SLGL"
+}
 ]
 }

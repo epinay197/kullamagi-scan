@@ -1,10 +1,11 @@
 {
-  "asof": "2026-12-23",
-  "page": "scan_2026-12-23.html",
-  "candidates": 1,
+  "asof": "2026-12-24",
+  "page": "scan_2026-12-24.html",
+  "candidates": 2,
   "regime_on": true,
-  "entry_session": "2026-12-24",
+  "entry_session": "2026-12-28",
   "tickers": [
-    "ULCC"
+    "CHWY",
+    "SLGL"
   ]
 }
