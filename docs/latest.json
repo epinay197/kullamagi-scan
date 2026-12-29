@@ -1,11 +1,14 @@
 {
-  "asof": "2026-12-24",
-  "page": "scan_2026-12-24.html",
-  "candidates": 2,
+  "asof": "2026-12-28",
+  "page": "scan_2026-12-28.html",
+  "candidates": 5,
   "regime_on": true,
-  "entry_session": "2026-12-28",
+  "entry_session": "2026-12-29",
   "tickers": [
-    "CHWY",
-    "SLGL"
+    "SLGL",
+    "OKTA",
+    "ATEX",
+    "VCEL",
+    "ZS"
   ]
 }

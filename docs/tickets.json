@@ -1,114 +1,37 @@
 {
- "made": "2026-12-28T09:31:21-05:00",
- "asof": "2026-12-24",
- "entry_date": "2026-12-28",
+ "made": "2026-12-29T03:01:08-05:00",
+ "asof": "2026-12-28",
+ "entry_date": "2026-12-29",
  "regime_on": true,
  "cands": [
   {
-   "sym": "CHWY",
-   "pivot": 27.16,
-   "stop": 26.62,
-   "adr_mult": 0.41158425693243345,
-   "adr_pct": 4.785918092821658,
-   "partial_date": "2027-01-04",
-   "plan": {
-    "priced_et": "Mon 28 Dec 09:31",
-    "price_note": "tastytrade live",
-    "risk_usd": 500.0,
-    "lv": {
-     "dir": "LONG",
-     "right": "C",
-     "trig": 27.16,
-     "tgt": 30.370642724405595,
-     "trig_name": "PTrans",
-     "tgt_name": "+GEX"
-    },
-    "price": 26.92,
-    "is_etf": false,
-    "A": {
-     "entry": 26.92,
-     "side": "BUY",
-     "stop_rule": "exit on a daily CLOSE below PTrans 27.16",
-     "target": 30.370642724405595,
-     "risk_per_share": -0.24,
-     "reward_per_share": 3.45,
-     "rr": null,
-     "shares_for_budget": 0
-    },
-    "B": {
-     "name": "P2P call spread (PTrans -> +GEX)",
-     "right": "C",
-     "expiry": "2027-02-19",
-     "dte": 53,
-     "long": {
-      "occ": "CHWY270219C00025000",
-      "strike": 25.0,
-      "bid": 2.78,
-      "ask": 3.05,
-      "mid": 2.92,
-      "delta": 0.688742613,
-      "oi": 94
-     },
-     "short": {
-      "occ": "CHWY270219C00030000",
-      "strike": 30.0,
-      "bid": 0.6,
-      "ask": 0.72,
-      "mid": 0.66,
-      "delta": 0.265588593,
-      "oi": 564
-     },
-     "debit": 2.26,
-     "natural": 2.45,
-     "width": 5.0,
-     "max_loss": 226,
-     "max_gain": 274,
-     "rr": 1.21,
-     "breakeven": 27.26,
-     "be_move_pct": 1.26,
-     "net_delta": 0.42,
-     "qty_for_budget": 2,
-     "limit_hint": 2.31
-    },
-    "best": "B",
-    "best_why": "highest reward/risk (1.21) that fits the $500 cap - 2 spread(s) for about $452 at risk",
-    "verdict": "SKIP",
-    "pro": [],
-    "con": [
-     "Already above PTrans before this session - late entry, not the trigger",
-     "Reward/risk to +GEX 0.00 (below 3.0)"
-    ],
-    "note": "tastytrade live"
-   }
-  },
-  {
    "sym": "SLGL",
-   "pivot": 258.01,
-   "stop": 233.39,
-   "adr_mult": 0.8863056353971134,
-   "adr_pct": 10.76581297051526,
-   "partial_date": "2027-01-04",
+   "pivot": 260.81,
+   "stop": 249.97,
+   "adr_mult": 0.4035968947128571,
+   "adr_pct": 10.298102898174854,
+   "partial_date": "2027-01-05",
    "plan": {
-    "priced_et": "Mon 28 Dec 09:31",
-    "price_note": "tastytrade live",
+    "priced_et": "Tue 29 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
     "risk_usd": 500.0,
     "lv": {
      "dir": "LONG",
      "right": "C",
-     "trig": 258.01,
-     "tgt": 326.61887889170924,
+     "trig": 260.81,
+     "tgt": 327.1504509567627,
      "trig_name": "PTrans",
      "tgt_name": "+GEX"
     },
-    "price": 251.51,
+    "price": 255.32,
     "is_etf": false,
     "A": {
-     "entry": 251.51,
+     "entry": 255.32,
      "side": "BUY",
-     "stop_rule": "exit on a daily CLOSE below PTrans 258.01",
-     "target": 326.61887889170924,
-     "risk_per_share": -6.5,
-     "reward_per_share": 75.11,
+     "stop_rule": "exit on a daily CLOSE below PTrans 260.81",
+     "target": 327.1504509567627,
+     "risk_per_share": -5.49,
+     "reward_per_share": 71.83,
      "rr": null,
      "shares_for_budget": 0
     },
@@ -120,7 +43,493 @@
      "Reward/risk to +GEX 0.00 (below 3.0)",
      "No priced option spread - see the note under the card"
     ],
-    "note": "tastytrade live"
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  },
+  {
+   "sym": "OKTA",
+   "pivot": 231.84,
+   "stop": 225.45,
+   "adr_mult": 0.44361023876438355,
+   "adr_pct": 6.215862164580868,
+   "partial_date": "2027-01-05",
+   "plan": {
+    "priced_et": "Tue 29 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 231.8399,
+     "tgt": 267.43469610746024,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 231.75,
+    "is_etf": false,
+    "A": {
+     "entry": 231.75,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 231.84",
+     "target": 267.43469610746024,
+     "risk_per_share": -0.09,
+     "reward_per_share": 35.68,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "OKTA270219C00230000",
+      "strike": 230.0,
+      "bid": 20.3,
+      "ask": 22.75,
+      "mid": 21.52,
+      "delta": 0.554009947,
+      "oi": 582
+     },
+     "short": {
+      "occ": "OKTA270219C00260000",
+      "strike": 260.0,
+      "bid": 9.5,
+      "ask": 11.2,
+      "mid": 10.35,
+      "delta": 0.339384196,
+      "oi": 580
+     },
+     "debit": 11.17,
+     "natural": 13.25,
+     "width": 30.0,
+     "max_loss": 1117,
+     "max_gain": 1883,
+     "rr": 1.69,
+     "breakeven": 241.17,
+     "be_move_pct": 4.06,
+     "net_delta": 0.21,
+     "qty_for_budget": 0,
+     "limit_hint": 11.69
+    },
+    "C": {
+     "name": "Cheaper call spread (at-the-money -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "OKTA270219C00240000",
+      "strike": 240.0,
+      "bid": 16.2,
+      "ask": 18.35,
+      "mid": 17.27,
+      "delta": 0.479672073,
+      "oi": 346
+     },
+     "short": {
+      "occ": "OKTA270219C00260000",
+      "strike": 260.0,
+      "bid": 9.5,
+      "ask": 11.2,
+      "mid": 10.35,
+      "delta": 0.339384196,
+      "oi": 580
+     },
+     "debit": 6.92,
+     "natural": 8.85,
+     "width": 20.0,
+     "max_loss": 692,
+     "max_gain": 1308,
+     "rr": 1.89,
+     "breakeven": 246.92,
+     "be_move_pct": 6.55,
+     "net_delta": 0.14,
+     "qty_for_budget": 0,
+     "limit_hint": 7.4
+    },
+    "D": {
+     "name": "Cap-sized call spread (fits the $500 cap)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "OKTA270219C00240000",
+      "strike": 240.0,
+      "bid": 16.2,
+      "ask": 18.35,
+      "mid": 17.27,
+      "delta": 0.479672073,
+      "oi": 346
+     },
+     "short": {
+      "occ": "OKTA270219C00250000",
+      "strike": 250.0,
+      "bid": 12.3,
+      "ask": 14.4,
+      "mid": 13.35,
+      "delta": 0.407843886,
+      "oi": 641
+     },
+     "debit": 3.92,
+     "natural": 6.05,
+     "width": 10.0,
+     "max_loss": 392,
+     "max_gain": 608,
+     "rr": 1.55,
+     "breakeven": 243.92,
+     "be_move_pct": 5.25,
+     "net_delta": 0.07,
+     "qty_for_budget": 1,
+     "limit_hint": 4.45
+    },
+    "best": "D",
+    "best_why": "highest reward/risk (1.55) that fits the $500 cap - 1 spread(s) for about $392 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)",
+     "One spread: B risks $1,117, C risks $692 - above the $500 per-order cap; D fits"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  },
+  {
+   "sym": "ATEX",
+   "pivot": 105.72,
+   "stop": 101.53,
+   "adr_mult": 0.5061894730833506,
+   "adr_pct": 7.83901871967422,
+   "partial_date": "2027-01-05",
+   "plan": {
+    "priced_et": "Tue 29 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 105.72,
+     "tgt": 126.18990415838576,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 102.9,
+    "is_etf": false,
+    "A": {
+     "entry": 102.9,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 105.72",
+     "target": 126.18990415838576,
+     "risk_per_share": -2.82,
+     "reward_per_share": 23.29,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "ATEX270219C00105000",
+      "strike": 105.0,
+      "bid": 10.2,
+      "ask": 14.3,
+      "mid": 12.25,
+      "delta": 0.540078019,
+      "oi": 19
+     },
+     "short": {
+      "occ": "ATEX270219C00125000",
+      "strike": 125.0,
+      "bid": 4.0,
+      "ask": 7.0,
+      "mid": 5.5,
+      "delta": 0.317637952,
+      "oi": 76
+     },
+     "debit": 6.75,
+     "natural": 10.3,
+     "width": 20.0,
+     "max_loss": 675,
+     "max_gain": 1325,
+     "rr": 1.96,
+     "breakeven": 111.75,
+     "be_move_pct": 8.6,
+     "net_delta": 0.22,
+     "qty_for_budget": 0,
+     "limit_hint": 7.64
+    },
+    "D": {
+     "name": "Cap-sized call spread (fits the $500 cap)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "ATEX270219C00105000",
+      "strike": 105.0,
+      "bid": 10.2,
+      "ask": 14.3,
+      "mid": 12.25,
+      "delta": 0.540078019,
+      "oi": 19
+     },
+     "short": {
+      "occ": "ATEX270219C00120000",
+      "strike": 120.0,
+      "bid": 5.5,
+      "ask": 9.4,
+      "mid": 7.45,
+      "delta": 0.374823411,
+      "oi": 626
+     },
+     "debit": 4.8,
+     "natural": 8.8,
+     "width": 15.0,
+     "max_loss": 480,
+     "max_gain": 1020,
+     "rr": 2.12,
+     "breakeven": 109.8,
+     "be_move_pct": 6.71,
+     "net_delta": 0.17,
+     "qty_for_budget": 1,
+     "limit_hint": 5.8
+    },
+    "best": "D",
+    "best_why": "highest reward/risk (2.12) that fits the $500 cap - 1 spread(s) for about $480 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)",
+     "One spread: B risks $675 - above the $500 per-order cap; D fits"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  },
+  {
+   "sym": "VCEL",
+   "pivot": 63.2,
+   "stop": 62.01,
+   "adr_mult": 0.5794743519313051,
+   "adr_pct": 3.262738376482654,
+   "partial_date": "2027-01-05",
+   "plan": {
+    "priced_et": "Tue 29 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 63.205,
+     "tgt": 68.29866806341397,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 62.25,
+    "is_etf": false,
+    "A": {
+     "entry": 62.25,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 63.205",
+     "target": 68.29866806341397,
+     "risk_per_share": -0.95,
+     "reward_per_share": 6.05,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "VCEL270219C00060000",
+      "strike": 60.0,
+      "bid": 3.1,
+      "ask": 8.0,
+      "mid": 5.55,
+      "delta": 0.617713679,
+      "oi": 0
+     },
+     "short": {
+      "occ": "VCEL270219C00065000",
+      "strike": 65.0,
+      "bid": 0.7,
+      "ask": 5.5,
+      "mid": 3.1,
+      "delta": 0.429305978,
+      "oi": 0
+     },
+     "debit": 2.45,
+     "natural": 7.3,
+     "width": 5.0,
+     "max_loss": 245,
+     "max_gain": 255,
+     "rr": 1.04,
+     "breakeven": 62.45,
+     "be_move_pct": 0.32,
+     "net_delta": 0.19,
+     "qty_for_budget": 2,
+     "limit_hint": 3.66
+    },
+    "best": "B",
+    "best_why": "highest reward/risk (1.04) that fits the $500 cap - 2 spread(s) for about $490 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
+   }
+  },
+  {
+   "sym": "ZS",
+   "pivot": 290.24,
+   "stop": 280.91,
+   "adr_mult": 0.633512522305596,
+   "adr_pct": 5.074218619522435,
+   "partial_date": "2027-01-05",
+   "plan": {
+    "priced_et": "Tue 29 Dec 03:01",
+    "price_note": "tastytrade, last session's quote (market closed)",
+    "risk_usd": 500.0,
+    "lv": {
+     "dir": "LONG",
+     "right": "C",
+     "trig": 290.24,
+     "tgt": 326.6167079396157,
+     "trig_name": "PTrans",
+     "tgt_name": "+GEX"
+    },
+    "price": 290.07,
+    "is_etf": false,
+    "A": {
+     "entry": 290.07,
+     "side": "BUY",
+     "stop_rule": "exit on a daily CLOSE below PTrans 290.24",
+     "target": 326.6167079396157,
+     "risk_per_share": -0.17,
+     "reward_per_share": 36.55,
+     "rr": null,
+     "shares_for_budget": 0
+    },
+    "B": {
+     "name": "P2P call spread (PTrans -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "ZS270219C00290000",
+      "strike": 290.0,
+      "bid": 22.7,
+      "ask": 25.75,
+      "mid": 24.23,
+      "delta": 0.547607202,
+      "oi": 117
+     },
+     "short": {
+      "occ": "ZS270219C00320000",
+      "strike": 320.0,
+      "bid": 11.2,
+      "ask": 14.05,
+      "mid": 12.62,
+      "delta": 0.357273591,
+      "oi": 220
+     },
+     "debit": 11.61,
+     "natural": 14.55,
+     "width": 30.0,
+     "max_loss": 1161,
+     "max_gain": 1839,
+     "rr": 1.58,
+     "breakeven": 301.61,
+     "be_move_pct": 3.98,
+     "net_delta": 0.19,
+     "qty_for_budget": 0,
+     "limit_hint": 12.34
+    },
+    "C": {
+     "name": "Cheaper call spread (at-the-money -> +GEX)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "ZS270219C00300000",
+      "strike": 300.0,
+      "bid": 18.2,
+      "ask": 21.15,
+      "mid": 19.67,
+      "delta": 0.479133891,
+      "oi": 98
+     },
+     "short": {
+      "occ": "ZS270219C00320000",
+      "strike": 320.0,
+      "bid": 11.2,
+      "ask": 14.05,
+      "mid": 12.62,
+      "delta": 0.357273591,
+      "oi": 220
+     },
+     "debit": 7.05,
+     "natural": 9.95,
+     "width": 20.0,
+     "max_loss": 705,
+     "max_gain": 1295,
+     "rr": 1.84,
+     "breakeven": 307.05,
+     "be_move_pct": 5.85,
+     "net_delta": 0.12,
+     "qty_for_budget": 0,
+     "limit_hint": 7.77
+    },
+    "D": {
+     "name": "Cap-sized call spread (fits the $500 cap)",
+     "right": "C",
+     "expiry": "2027-02-19",
+     "dte": 53,
+     "long": {
+      "occ": "ZS270219C00300000",
+      "strike": 300.0,
+      "bid": 18.2,
+      "ask": 21.15,
+      "mid": 19.67,
+      "delta": 0.479133891,
+      "oi": 98
+     },
+     "short": {
+      "occ": "ZS270219C00310000",
+      "strike": 310.0,
+      "bid": 14.35,
+      "ask": 17.2,
+      "mid": 15.77,
+      "delta": 0.412439593,
+      "oi": 46
+     },
+     "debit": 3.9,
+     "natural": 6.8,
+     "width": 10.0,
+     "max_loss": 390,
+     "max_gain": 610,
+     "rr": 1.56,
+     "breakeven": 303.9,
+     "be_move_pct": 4.77,
+     "net_delta": 0.07,
+     "qty_for_budget": 1,
+     "limit_hint": 4.62
+    },
+    "best": "D",
+    "best_why": "highest reward/risk (1.56) that fits the $500 cap - 1 spread(s) for about $390 at risk",
+    "verdict": "SKIP",
+    "pro": [],
+    "con": [
+     "Already above PTrans before this session - late entry, not the trigger",
+     "Reward/risk to +GEX 0.00 (below 3.0)",
+     "One spread: B risks $1,161, C risks $705 - above the $500 per-order cap; D fits"
+    ],
+    "note": "tastytrade, last session's quote (market closed)"
    }
   }
  ]

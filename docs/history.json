@@ -889,5 +889,72 @@
 "stop": 233.3912,
 "ticker": "SLGL"
 }
+],
+"2026-12-28": [
+{
+"adr_mult": 0.4035968947128571,
+"adr_pct": 10.298102898174854,
+"asof": "2026-12-28",
+"close": 255.32,
+"kind": "CAND",
+"mfe_price": 327.1504509567627,
+"pivot": 260.81,
+"regime_on": true,
+"shares": 4,
+"stop": 249.97,
+"ticker": "SLGL"
+},
+{
+"adr_mult": 0.44361023876438355,
+"adr_pct": 6.215862164580868,
+"asof": "2026-12-28",
+"close": 230.97,
+"kind": "CAND",
+"mfe_price": 267.43469610746024,
+"pivot": 231.8399,
+"regime_on": true,
+"shares": 7,
+"stop": 225.4471,
+"ticker": "OKTA"
+},
+{
+"adr_mult": 0.5061894730833506,
+"adr_pct": 7.83901871967422,
+"asof": "2026-12-28",
+"close": 102.9,
+"kind": "CAND",
+"mfe_price": 126.18990415838576,
+"pivot": 105.72,
+"regime_on": true,
+"shares": 11,
+"stop": 101.525,
+"ticker": "ATEX"
+},
+{
+"adr_mult": 0.5794743519313051,
+"adr_pct": 3.262738376482654,
+"asof": "2026-12-28",
+"close": 62.43,
+"kind": "CAND",
+"mfe_price": 68.29866806341397,
+"pivot": 63.205,
+"regime_on": true,
+"shares": 39,
+"stop": 62.01,
+"ticker": "VCEL"
+},
+{
+"adr_mult": 0.633512522305596,
+"adr_pct": 5.074218619522435,
+"asof": "2026-12-28",
+"close": 289.85,
+"kind": "CAND",
+"mfe_price": 326.6167079396157,
+"pivot": 290.24,
+"regime_on": true,
+"shares": 5,
+"stop": 280.91,
+"ticker": "ZS"
+}
 ]
 }
