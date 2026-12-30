@@ -956,5 +956,98 @@
 "stop": 280.91,
 "ticker": "ZS"
 }
+],
+"2026-12-29": [
+{
+"adr_mult": 0.356442767300742,
+"adr_pct": 4.769519464031514,
+"asof": "2026-12-29",
+"close": 8.19,
+"kind": "CAND",
+"mfe_price": 9.205141721821597,
+"pivot": 8.235,
+"regime_on": true,
+"shares": 303,
+"stop": 8.095,
+"ticker": "TDOC"
+},
+{
+"adr_mult": 0.4254544633215966,
+"adr_pct": 4.880865510663147,
+"asof": "2026-12-29",
+"close": 26.01,
+"kind": "CAND",
+"mfe_price": 29.409028388585654,
+"pivot": 26.245,
+"regime_on": true,
+"shares": 91,
+"stop": 25.7,
+"ticker": "CHWY"
+},
+{
+"adr_mult": 0.472706868489693,
+"adr_pct": 4.864674284338841,
+"asof": "2026-12-29",
+"close": 31.77,
+"kind": "CAND",
+"mfe_price": 36.046666896209594,
+"pivot": 32.18,
+"regime_on": true,
+"shares": 67,
+"stop": 31.44,
+"ticker": "NAVN"
+},
+{
+"adr_mult": 0.5218350428688938,
+"adr_pct": 5.958746370209566,
+"asof": "2026-12-29",
+"close": 66.84,
+"kind": "CAND",
+"mfe_price": 78.17992868629148,
+"pivot": 68.1496,
+"regime_on": true,
+"shares": 23,
+"stop": 66.0305,
+"ticker": "ETON"
+},
+{
+"adr_mult": 0.5901067170526415,
+"adr_pct": 3.8838301577386316,
+"asof": "2026-12-29",
+"close": 55.05,
+"kind": "CAND",
+"mfe_price": 60.48988973724268,
+"pivot": 55.195,
+"regime_on": true,
+"shares": 39,
+"stop": 53.93,
+"ticker": "TGLS"
+},
+{
+"adr_mult": 0.6871788005481493,
+"adr_pct": 5.101017485687668,
+"asof": "2026-12-29",
+"close": 162.75,
+"kind": "CAND",
+"mfe_price": 185.50769797994596,
+"pivot": 164.75,
+"regime_on": true,
+"shares": 8,
+"stop": 158.975,
+"ticker": "WING"
+},
+{
+"adr_mult": 0.7494819164337945,
+"adr_pct": 3.3184940071654965,
+"asof": "2026-12-29",
+"close": 108.64,
+"kind": "CAND",
+"mfe_price": 117.89110274341257,
+"pivot": 108.96,
+"regime_on": true,
+"shares": 18,
+"stop": 106.25,
+"ticker": "BAH"
+}
 ]
 }

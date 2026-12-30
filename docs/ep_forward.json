@@ -1,5 +1,5 @@
 {
- "panel_end": "2026-12-28",
+ "panel_end": "2026-12-29",
  "start": "2026-12-14",
  "decide_n": 150,
  "events": [
@@ -22,9 +22,9 @@
    "stop": 7.35,
    "gap": 16.1,
    "vol_x": 5.1,
-   "R": 1.321,
+   "R": 1.014,
    "exit": "timeout",
-   "held": 7,
+   "held": 8,
    "closed": false
   },
   {
@@ -34,9 +34,9 @@
    "stop": 275.82,
    "gap": 20.8,
    "vol_x": 3.9,
-   "R": 0.906,
+   "R": 0.826,
    "exit": "timeout",
-   "held": 7,
+   "held": 8,
    "closed": false
   },
   {
@@ -54,9 +54,9 @@
  ],
  "n": 4,
  "n_closed": 2,
- "mean_R": 0.046,
+ "mean_R": -0.051,
  "mean_R_closed": -1.021,
  "ctl_n": 20,
- "ctl_mean_R": 0.562,
+ "ctl_mean_R": 0.576,
  "latest": []
 }
