@@ -1,16 +1,15 @@
 {
-  "asof": "2026-12-29",
-  "page": "scan_2026-12-29.html",
-  "candidates": 7,
-  "regime_on": true,
-  "entry_session": "2026-12-30",
+  "asof": "2026-12-30",
+  "page": "scan_2026-12-30.html",
+  "candidates": 6,
+  "regime_on": false,
+  "entry_session": "2026-12-31",
   "tickers": [
-    "TDOC",
+    "WING",
+    "PRCT",
+    "CHTR",
     "CHWY",
     "NAVN",
-    "ETON",
-    "TGLS",
-    "WING",
-    "BAH"
+    "KD"
   ]
 }

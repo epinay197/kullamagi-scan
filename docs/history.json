@@ -1049,5 +1049,85 @@
 "stop": 106.25,
 "ticker": "BAH"
 }
+],
+"2026-12-30": [
+{
+"adr_mult": 0.40821484570398847,
+"adr_pct": 5.001056469809493,
+"asof": "2026-12-30",
+"close": 161.5,
+"kind": "CAND",
+"mfe_price": 182.98869506077543,
+"pivot": 162.87,
+"regime_on": false,
+"shares": 15,
+"stop": 159.545,
+"ticker": "WING"
+},
+{
+"adr_mult": 0.44838646225227285,
+"adr_pct": 5.19345737976456,
+"asof": "2026-12-30",
+"close": 29.72,
+"kind": "CAND",
+"mfe_price": 33.91604862224235,
+"pivot": 30.06,
+"regime_on": false,
+"shares": 71,
+"stop": 29.36,
+"ticker": "PRCT"
+},
+{
+"adr_mult": 0.5257717528674626,
+"adr_pct": 4.620999280595352,
+"asof": "2026-12-30",
+"close": 179.2,
+"kind": "CAND",
+"mfe_price": 204.52243789709053,
+"pivot": 183.57,
+"regime_on": false,
+"shares": 11,
+"stop": 179.11,
+"ticker": "CHTR"
+},
+{
+"adr_mult": 0.5452693533372577,
+"adr_pct": 4.786663582683166,
+"asof": "2026-12-30",
+"close": 25.67,
+"kind": "CAND",
+"mfe_price": 29.34796184746974,
+"pivot": 26.245,
+"regime_on": false,
+"shares": 72,
+"stop": 25.56,
+"ticker": "CHWY"
+},
+{
+"adr_mult": 0.7270324753823987,
+"adr_pct": 4.772070756078712,
+"asof": "2026-12-30",
+"close": 32.0,
+"kind": "CAND",
+"mfe_price": 36.40903070977945,
+"pivot": 32.57,
+"regime_on": false,
+"shares": 44,
+"stop": 31.44,
+"ticker": "NAVN"
+},
+{
+"adr_mult": 0.8286635305495619,
+"adr_pct": 4.1754116317932315,
+"asof": "2026-12-30",
+"close": 17.45,
+"kind": "CAND",
+"mfe_price": 19.44822892459231,
+"pivot": 17.63,
+"regime_on": false,
+"shares": 81,
+"stop": 17.02,
+"ticker": "KD"
+}
 ]
 }

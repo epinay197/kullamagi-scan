@@ -1,133 +1,97 @@
 {
- "panel_end": "2026-12-29",
+ "panel_end": "2026-12-30",
  "start": "2026-12-16",
  "bear_on": false,
  "latest": [
   {
-   "sym": "COGT",
-   "pivot": 25.73,
-   "stop": 26.94,
-   "close": 25.82,
-   "adr_mult": 1.02,
-   "drop": -38.0,
-   "base": 11
+   "sym": "AEHR",
+   "pivot": 44.42,
+   "stop": 51.34,
+   "close": 45.57,
+   "adr_mult": 2.1,
+   "drop": -37.0,
+   "base": 23
   },
   {
-   "sym": "CRDO",
-   "pivot": 88.9,
-   "stop": 96.88,
-   "close": 89.53,
-   "adr_mult": 1.37,
-   "drop": -41.0,
-   "base": 10
-  },
-  {
-   "sym": "CTVA",
-   "pivot": 7.64,
-   "stop": 7.8,
-   "close": 7.7,
-   "adr_mult": 0.61,
-   "drop": -36.0,
-   "base": 11
+   "sym": "AXTI",
+   "pivot": 31.53,
+   "stop": 34.5,
+   "close": 32.31,
+   "adr_mult": 1.2,
+   "drop": -50.0,
+   "base": 23
   },
   {
    "sym": "DAMD",
-   "pivot": 7.32,
+   "pivot": 7.18,
    "stop": 7.8,
-   "close": 7.52,
-   "adr_mult": 0.61,
+   "close": 7.67,
+   "adr_mult": 0.84,
    "drop": -58.0,
-   "base": 31
+   "base": 32
   },
   {
    "sym": "FORM",
-   "pivot": 71.32,
-   "stop": 76.0,
-   "close": 71.81,
-   "adr_mult": 1.38,
+   "pivot": 70.42,
+   "stop": 74.68,
+   "close": 71.07,
+   "adr_mult": 1.3,
    "drop": -36.0,
-   "base": 22
+   "base": 23
   },
   {
-   "sym": "INTC",
-   "pivot": 57.23,
-   "stop": 58.74,
-   "close": 57.5,
-   "adr_mult": 0.55,
-   "drop": -43.0,
-   "base": 22
-  },
-  {
-   "sym": "NVDU",
-   "pivot": 44.62,
-   "stop": 47.69,
-   "close": 45.1,
-   "adr_mult": 0.87,
+   "sym": "KORU",
+   "pivot": 5.75,
+   "stop": 6.39,
+   "close": 5.8,
+   "adr_mult": 1.49,
    "drop": -62.0,
-   "base": 10
-  },
-  {
-   "sym": "NVDX",
-   "pivot": 6.12,
-   "stop": 6.5,
-   "close": 6.19,
-   "adr_mult": 0.79,
-   "drop": -62.0,
-   "base": 10
+   "base": 23
   },
   {
    "sym": "PLAB",
-   "pivot": 19.48,
+   "pivot": 19.31,
    "stop": 20.0,
-   "close": 19.72,
-   "adr_mult": 0.62,
+   "close": 19.68,
+   "adr_mult": 0.85,
    "drop": -35.0,
-   "base": 10
+   "base": 11
+  },
+  {
+   "sym": "SITM",
+   "pivot": 148.43,
+   "stop": 159.31,
+   "close": 151.2,
+   "adr_mult": 1.31,
+   "drop": -72.0,
+   "base": 16
   },
   {
    "sym": "SNDK",
-   "pivot": 85.62,
-   "stop": 91.51,
-   "close": 86.52,
-   "adr_mult": 0.96,
-   "drop": -95.0,
-   "base": 22
-  },
-  {
-   "sym": "SOXL",
-   "pivot": 36.66,
-   "stop": 40.6,
-   "close": 37.2,
-   "adr_mult": 0.96,
-   "drop": -70.0,
-   "base": 22
-  },
-  {
-   "sym": "STRL",
-   "pivot": 280.64,
-   "stop": 300.0,
-   "close": 282.55,
-   "adr_mult": 1.29,
-   "drop": -37.0,
-   "base": 22
-  },
-  {
-   "sym": "TECL",
-   "pivot": 95.52,
-   "stop": 99.9,
-   "close": 96.32,
-   "adr_mult": 0.67,
-   "drop": -50.0,
-   "base": 10
-  },
-  {
-   "sym": "USD",
-   "pivot": 43.09,
-   "stop": 45.44,
-   "close": 43.35,
+   "pivot": 85.03,
+   "stop": 89.6,
+   "close": 85.55,
    "adr_mult": 0.77,
-   "drop": -52.0,
-   "base": 22
+   "drop": -95.0,
+   "base": 23
+  },
+  {
+   "sym": "UCTT",
+   "pivot": 34.45,
+   "stop": 37.17,
+   "close": 34.9,
+   "adr_mult": 1.53,
+   "drop": -37.0,
+   "base": 23
+  },
+  {
+   "sym": "UMC",
+   "pivot": 12.3,
+   "stop": 12.79,
+   "close": 12.38,
+   "adr_mult": 1.25,
+   "drop": -40.0,
+   "base": 26
   }
  ],
  "ledger": [
@@ -144,27 +108,27 @@
    "sym": "AEHR",
    "date": "2026-12-29",
    "entry": 48.19,
-   "R": 0.67,
-   "exit": "timeout",
-   "held": 0,
-   "closed": false
-  },
-  {
-   "sym": "AGQ",
-   "date": "2026-12-28",
-   "entry": 29.76,
-   "R": 1.383,
+   "R": 1.459,
    "exit": "timeout",
    "held": 1,
    "closed": false
   },
   {
    "sym": "AGQ",
+   "date": "2026-12-28",
+   "entry": 29.76,
+   "R": 2.887,
+   "exit": "timeout",
+   "held": 2,
+   "closed": false
+  },
+  {
+   "sym": "AGQ",
    "date": "2026-12-29",
    "entry": 29.36,
-   "R": 0.846,
+   "R": 2.404,
    "exit": "timeout",
-   "held": 0,
+   "held": 1,
    "closed": false
   },
   {
@@ -180,7 +144,16 @@
    "sym": "COGT",
    "date": "2026-12-29",
    "entry": 26.18,
-   "R": 0.56,
+   "R": 1.296,
+   "exit": "timeout",
+   "held": 1,
+   "closed": false
+  },
+  {
+   "sym": "COGT",
+   "date": "2026-12-30",
+   "entry": 25.6,
+   "R": 0.377,
    "exit": "timeout",
    "held": 0,
    "closed": false
@@ -189,7 +162,34 @@
    "sym": "CRDO",
    "date": "2026-12-29",
    "entry": 90.45,
-   "R": 0.306,
+   "R": 0.74,
+   "exit": "timeout",
+   "held": 1,
+   "closed": false
+  },
+  {
+   "sym": "CRDO",
+   "date": "2026-12-30",
+   "entry": 88.86,
+   "R": 0.211,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "sym": "CTVA",
+   "date": "2026-12-30",
+   "entry": 7.64,
+   "R": 1.572,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "sym": "DAMD",
+   "date": "2026-12-30",
+   "entry": 7.32,
+   "R": -0.922,
    "exit": "timeout",
    "held": 0,
    "closed": false
@@ -204,12 +204,30 @@
    "closed": true
   },
   {
+   "sym": "FORM",
+   "date": "2026-12-30",
+   "entry": 71.28,
+   "R": 0.121,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
    "sym": "GDXU",
    "date": "2026-12-28",
    "entry": 52.48,
-   "R": 1.027,
+   "R": 2.155,
    "exit": "timeout",
-   "held": 1,
+   "held": 2,
+   "closed": false
+  },
+  {
+   "sym": "INTC",
+   "date": "2026-12-30",
+   "entry": 57.2,
+   "R": 0.457,
+   "exit": "timeout",
+   "held": 0,
    "closed": false
   },
   {
@@ -231,6 +249,33 @@
    "closed": true
   },
   {
+   "sym": "NVDU",
+   "date": "2026-12-30",
+   "entry": 44.6,
+   "R": 1.01,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "sym": "NVDX",
+   "date": "2026-12-30",
+   "entry": 6.12,
+   "R": 0.971,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "sym": "PLAB",
+   "date": "2026-12-30",
+   "entry": 19.48,
+   "R": -0.515,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
    "sym": "SNDK",
    "date": "2026-12-28",
    "entry": 83.36,
@@ -238,6 +283,15 @@
    "exit": "stop",
    "held": 1,
    "closed": true
+  },
+  {
+   "sym": "SNDK",
+   "date": "2026-12-30",
+   "entry": 85.58,
+   "R": 0.006,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
   },
   {
    "sym": "SOXL",
@@ -249,10 +303,37 @@
    "closed": true
   },
   {
+   "sym": "SOXL",
+   "date": "2026-12-30",
+   "entry": 36.64,
+   "R": 0.591,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
    "sym": "STRL",
    "date": "2026-12-29",
    "entry": 286.82,
-   "R": 0.549,
+   "R": 0.153,
+   "exit": "timeout",
+   "held": 1,
+   "closed": false
+  },
+  {
+   "sym": "STRL",
+   "date": "2026-12-30",
+   "entry": 280.5,
+   "R": -0.685,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
+   "sym": "TECL",
+   "date": "2026-12-30",
+   "entry": 95.47,
+   "R": 0.341,
    "exit": "timeout",
    "held": 0,
    "closed": false
@@ -294,6 +375,15 @@
    "closed": true
   },
   {
+   "sym": "USD",
+   "date": "2026-12-30",
+   "entry": 43.07,
+   "R": 0.832,
+   "exit": "timeout",
+   "held": 0,
+   "closed": false
+  },
+  {
    "sym": "VSXY",
    "date": "2026-12-18",
    "entry": 78.05,
@@ -321,9 +411,9 @@
    "closed": true
   }
  ],
- "n": 21,
+ "n": 35,
  "n_closed": 14,
- "mean_R": -0.38,
- "ctl_n": 109,
- "ctl_mean_R": -0.207
+ "mean_R": 0.061,
+ "ctl_n": 156,
+ "ctl_mean_R": -0.052
 }
